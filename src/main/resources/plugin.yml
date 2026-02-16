@@ -1,0 +1,6 @@
+name: ShieldSoundFix
+version: 1.0.0
+main: site.choice21.ShieldSoundFix
+api-version: 1.21
+author: choice21
+description: literally just makes a sound when you hit a blocked shield. Thank you paper 
